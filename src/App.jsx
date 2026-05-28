@@ -22,7 +22,7 @@ export default function BodyshapeGymWebsite() {
           <div className="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
 
             <img
-              src="/src/assets/logo gym(2).jpg"
+              src="/src/assets/logo.jpg"
               alt="Bodyshape Gym"
               className="w-20 h-20 object-contain rounded-full"
             />
@@ -141,7 +141,7 @@ export default function BodyshapeGymWebsite() {
            <div className="w-32 h-32 rounded-full border-2 border-orange-500 flex items-center justify-center shrink-0 overflow-hidden">
 
   <img
-    src="/src/assets/reformer-logo.png"
+    src="/src/assets/reformer.png"
     alt="Reformer Pilates"
     className="w-[88%] h-[88%] object-cover"
   />
@@ -292,7 +292,7 @@ export default function BodyshapeGymWebsite() {
 
               <div className="w-32 h-32 rounded-full border-2 border-orange-500 flex items-center justify-center shrink-0 p-3">
   <img
-    src="/src/assets/clinical_logo.jpg"
+    src="/src/assets/clinical.jpg"
     alt="Clinical"
     className="w-full h-full object-contain"
   />
