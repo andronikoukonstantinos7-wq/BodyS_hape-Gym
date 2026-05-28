@@ -1,4 +1,7 @@
-export default function BodyshapeGymWebsite() {
+import logo from "./assets/logo gym(2).jpg";
+import clinicalLogo from "./assets/clinical_logo.jpg";
+import reformerLogo from "./assets/reformer-logo.png";
+import transparentLogo from "./assets/bodyshape-transparent.png";export default function BodyshapeGymWebsite() {
   return (
     <div className="bg-black text-white min-h-screen overflow-hidden">
 
@@ -22,7 +25,7 @@ export default function BodyshapeGymWebsite() {
           <div className="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
 
             <img
-              src="/src/assets/logo.jpg"
+              src={logo}
               alt="Bodyshape Gym"
               className="w-20 h-20 object-contain rounded-full"
             />
@@ -62,7 +65,7 @@ export default function BodyshapeGymWebsite() {
           <div>
 
           <img
-  src="/src/assets/bodyshape-transparent.png"
+  src={transparentLogo}
   alt="Bodyshape"
   className="w-[320px] md:w-[700px] mx-auto mb-10 drop-shadow-[0_0_40px_rgba(255,120,0,0.35)]"
 />
@@ -141,7 +144,7 @@ export default function BodyshapeGymWebsite() {
            <div className="w-32 h-32 rounded-full border-2 border-orange-500 flex items-center justify-center shrink-0 overflow-hidden">
 
   <img
-    src="/src/assets/reformer.png"
+    src={reformerLogo}
     alt="Reformer Pilates"
     className="w-[88%] h-[88%] object-cover"
   />
@@ -292,7 +295,7 @@ export default function BodyshapeGymWebsite() {
 
               <div className="w-32 h-32 rounded-full border-2 border-orange-500 flex items-center justify-center shrink-0 p-3">
   <img
-    src="/src/assets/clinical.jpg"
+    src={clinicalLogo}
     alt="Clinical"
     className="w-full h-full object-contain"
   />
