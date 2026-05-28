@@ -1,8 +1,7 @@
-import logo from "./assets/logo gym(2).jpg";
-import clinicalLogo from "./assets/clinical_logo.jpg";
-import reformerLogo from "./assets/reformer-logo.png";
-import transparentLogo from "./assets/bodyshape-transparent.png";export default function BodyshapeGymWebsite() {
-  return (
+import logo from "./assets/logo.jpg";
+import transparentLogo from "./assets/bodyshape-transparent.png";
+import clinicalLogo from "./assets/clinical.jpg";
+import reformerLogo from "./assets/reformer.png"; return (
     <div className="bg-black text-white min-h-screen overflow-hidden">
 
       {/* HERO */}
